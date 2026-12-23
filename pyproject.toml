@@ -9,7 +9,7 @@ description = "A small log detection engine that runs Sigma-style YAML rules ove
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-dependencies = ["PyYAML>=6.0"]
+dependencies = ["PyYAML>=6.0.5"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff>=0.6", "bandit>=1.7"]

@@ -1,0 +1,14 @@
+id: ssh-login-root
+title: Successful SSH login as root
+description: A direct root SSH login, which should normally be disabled.
+severity: medium
+logsource: auth
+mitre:
+  tactic: Persistence
+  technique: T1078.003
+  technique_name: "Valid Accounts: Local Accounts"
+detection:
+  selection:
+    event_type: ssh_login
+    user: root
+  condition: selection

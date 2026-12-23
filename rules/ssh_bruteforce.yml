@@ -1,0 +1,19 @@
+id: ssh-bruteforce
+title: SSH brute-force login attempts
+description: >
+  Five or more failed SSH logins from the same source IP within 60 seconds,
+  a strong sign of password guessing.
+severity: high
+logsource: auth
+mitre:
+  tactic: Credential Access
+  technique: T1110
+  technique_name: Brute Force
+detection:
+  selection:
+    event_type: ssh_failed_login
+  threshold:
+    group_by: src_ip
+    count: 5
+    window_seconds: 60
+  condition: selection

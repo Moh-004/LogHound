@@ -1,0 +1,20 @@
+id: powershell-encoded
+title: Encoded PowerShell command
+description: >
+  PowerShell launched with an encoded command block, commonly used to hide
+  malicious scripts from logging and casual inspection.
+severity: high
+logsource: process
+mitre:
+  tactic: Execution
+  technique: T1059.001
+  technique_name: "Command and Scripting Interpreter: PowerShell"
+detection:
+  selection:
+    process|endswith: powershell.exe
+  flags:
+    command_line|contains:
+      - "-enc"
+      - "-EncodedCommand"
+      - "-e "
+  condition: selection and flags

@@ -1,0 +1,18 @@
+id: new-local-admin
+title: New account added to administrators group
+description: A user was added to a privileged local group — possible privilege escalation.
+severity: critical
+logsource: process
+mitre:
+  tactic: Persistence
+  technique: T1098
+  technique_name: Account Manipulation
+detection:
+  selection:
+    process|endswith: net.exe
+    command_line|contains: localgroup
+  admin_keywords:
+    command_line|re: "(?i)(administrators|administrateurs|admins)"
+  add_flag:
+    command_line|contains: "/add"
+  condition: selection and admin_keywords and add_flag

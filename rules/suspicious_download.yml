@@ -1,0 +1,19 @@
+id: curl-wget-to-tmp
+title: Download of a file into a temporary directory
+description: >
+  curl or wget writing into /tmp or /dev/shm, a common first step after initial
+  access to stage a payload.
+severity: medium
+logsource: process
+mitre:
+  tactic: Command and Control
+  technique: T1105
+  technique_name: Ingress Tool Transfer
+detection:
+  tools:
+    process|endswith:
+      - curl
+      - wget
+  staging:
+    command_line|re: "(/tmp/|/dev/shm/)"
+  condition: tools and staging

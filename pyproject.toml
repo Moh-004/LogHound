@@ -12,7 +12,7 @@ license = { text = "MIT" }
 dependencies = ["PyYAML>=6.0"]
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "ruff>=0.6", "bandit>=1.7"]
+dev = ["pytest>=8", "ruff>=0.17.8", "bandit>=1.7"]
 
 [project.scripts]
 loghound = "loghound.cli:main"

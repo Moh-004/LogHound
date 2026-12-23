@@ -125,7 +125,6 @@ an end-to-end run against the bundled rules and samples.
 
 ## What I learned
 
-<!-- This is a starting draft — read it, run it, and rewrite it in your own words. -->
 The thing that clicked was that a detection rule is really two separate problems: matching a single
 event against some criteria, and deciding when a *pattern* of events is suspicious. The first is just
 careful string comparison; the second (the brute-force threshold) needs a sliding time window and
